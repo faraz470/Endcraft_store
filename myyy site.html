@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENDcraft</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:tahoma;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#4b0082,#7b2cff,#a855f7,#5b21b6);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:rgba(0,0,0,.3);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+gap:15px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:10px 15px;
+border-radius:10px;
+transition:.3s;
+}
+
+nav a:hover{
+background:#9333ea;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+h1{
+margin-bottom:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px #d8b4fe;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.info{
+background:#9333ea;
+color:white;
+}
+
+.buy{
+background:white;
+color:#6d28d9;
+text-decoration:none;
+}
+
+.rules{
+max-width:900px;
+margin:auto;
+text-align:right;
+line-height:2;
+background:rgba(255,255,255,.1);
+padding:20px;
+border-radius:20px;
+}
+
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.8);
+justify-content:center;
+align-items:center;
+}
+
+.modal-box{
+background:white;
+color:#4b0082;
+width:90%;
+max-width:600px;
+padding:25px;
+border-radius:20px;
+}
+
+.close{
+margin-top:15px;
+padding:10px;
+width:100%;
+background:#7b2cff;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">👑 ENDcraft</div>
+
+<ul>
+<li><a href="#home">خانه</a></li>
+<li><a href="#shop">فروشگاه</a></li>
+<li><a href="#rules">قوانین</a></li>
+<li><a href="#ip">آیپی سرور</a></li>
+</ul>
+</nav>
+
+<section id="home">
+<h1>👑 به ENDcraft خوش آمدید</h1>
+<p>سرور حرفه‌ای سروایول ماینکرفت</p>
+</section>
+
+<section id="shop">
+<h1>🛒 فروشگاه رنک‌ها</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>👑 اندر کینگ</h2>
+<button class="btn info"
+onclick="showInfo('اندر کینگ','۶ هوم<br>۳ وارپ شخصی<br>۲۰ هزار کوین<br>تگ اختصاصی')">
+ویژگی‌ها
+</button>
+<a class="btn buy" href="https://rubika.ir/Xjames666">
+خرید رنک
+</a>
+</div>
+
+<div class="card">
+<h2>💎 اسپانسر</h2>
+<button class="btn info"
+onclick="showInfo('اسپانسر','فلای<br>اندر چست<br>۵ هوم<br>۱۵ هزار کوین')">
+ویژگی‌ها
+</button>
+<a class="btn buy" href="https://rubika.ir/Xjames666">
+خرید رنک
+</a>
+</div>
+
+<div class="card">
+<h2>🔥 لجند</h2>
+<button class="btn info"
+onclick="showInfo('لجند','۴ هوم<br>۱۰ هزار کوین<br>کیت ویژه')">
+ویژگی‌ها
+</button>
+<a class="btn buy" href="https://rubika.ir/Xjames666">
+خرید رنک
+</a>
+</div>
+
+<div class="card">
+<h2>وی ایپی</h2>
+<button class="btn info"
+onclick="showInfo('وی ایپی','اندر چست<br>3 هوم<br>11 هزار کوین')">
+ویژگی‌ها
+</button>
+<a class="btn buy" href="https://rubika.ir/Xjames666">
+خرید رنک
+</a>
+</div>
+
+</div>
+</section>
+
+<section id="rules">
+<h1>📜 قوانین سرور</h1>
+
+<div class="rules">
+1- احترام به همه بازیکنان الزامی است.<br>
+2- استفاده از هرگونه چیت ممنوع است.<br>
+3- تبلیغ سرور دیگر ممنوع است.<br>
+4- فحاشی ممنوع است.<br>
+5- اسپم ممنوع است.<br>
+6- سوءاستفاده از باگ ممنوع است.<br>
+7- مزاحمت برای بازیکنان ممنوع است.<br>
+8- رعایت قوانین اجباری است.<br>
+9- تصمیم مدیریت نهایی است.<br>
+10- تقلب در ایونت‌ها ممنوع است.
+</div>
+</section>
+
+<section id="ip">
+<h1>📡 آیپی سرور</h1>
+<div class="card">
+به زودی!
+</div>
+</section>
+
+<div class="modal" id="modal">
+<div class="modal-box">
+<h2 id="title"></h2>
+<div id="content"></div>
+
+<button class="close" onclick="closeInfo()">
+بستن
+</button>
+</div>
+</div>
+
+<script>
+function showInfo(title,content){
+document.getElementById("title").innerHTML=title;
+document.getElementById("content").innerHTML=content;
+document.getElementById("modal").style.display="flex";
+}
+
+function closeInfo(){
+document.getElementById("modal").style.display="none";
+}
+</script>
+
+</body>
+</html>
